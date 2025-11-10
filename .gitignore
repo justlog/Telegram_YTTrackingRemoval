@@ -1,0 +1,36 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# Built binaries
+youtube-bot-linux
+youtube-bot-linux-arm64
+youtube-bot.exe
+youtube-bot
+
+# Environment variables and tokens
+.env
+.env.local
+token.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
